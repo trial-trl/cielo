@@ -1,3 +1,4 @@
+import { EnumReasonCode } from "../../enums";
 import { Link } from "../link-model";
 
 export interface CancelTransactionResponseModel {
@@ -5,7 +6,7 @@ export interface CancelTransactionResponseModel {
   tid: string;
   proofOfSale: string;
   authorizationCode: string;
-  returnCode: string;
+  returnCode: EnumReasonCode;
   returnMessage: string;
   links: Link[];
 }

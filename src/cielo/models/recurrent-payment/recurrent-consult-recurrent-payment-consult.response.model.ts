@@ -1,3 +1,4 @@
+import { EnumTransactionStatus } from "../../enums";
 import { Link } from "../link-model";
 import { RecurrentTransaction } from "../recurrent-trasaction.model";
 
@@ -17,5 +18,5 @@ export interface RecurrentConsultRecurrentPaymentConsultResponseModel {
   successfulRecurrences: number;
   links: Link[];
   recurrentTransactions: RecurrentTransaction[];
-  status: number;
+  status: EnumTransactionStatus;
 }

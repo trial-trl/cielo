@@ -1,9 +1,12 @@
+import { EnumConsultBinCardType, EnumConsultBinStatusCode } from "../../enums";
+
 export interface ConsultBinResponseModel {
-  status: string;
+  status: EnumConsultBinStatusCode;
   provider: string;
-  cardType: string;
+  cardType: EnumConsultBinCardType;
   foreignCard: boolean;
   corporateCard: boolean;
   issuer: string;
   issuerCode: string;
+  prepaid: boolean;
 }

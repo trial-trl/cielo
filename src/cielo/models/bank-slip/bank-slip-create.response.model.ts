@@ -1,3 +1,4 @@
+import { EnumTransactionStatus } from '../../enums';
 import { AddressModel } from '../address.model';
 import { Link } from './../link-model';
 
@@ -23,7 +24,7 @@ import { Link } from './../link-model';
       country: string;
       provider: string;
       extraDataCollection: any[];
-      status: number;
+      status: EnumTransactionStatus;
       links: Link[];
   }
 

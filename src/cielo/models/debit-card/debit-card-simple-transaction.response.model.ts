@@ -1,3 +1,4 @@
+import { EnumReasonCode, EnumTransactionStatus } from '../../enums';
 import { Link } from '../link-model';
 
 export interface CustomerSimpleTransactionResponse {
@@ -23,8 +24,8 @@ export interface PaymentSimpleTransactionResponse {
   currency: string;
   country: string;
   extraDataCollection: any[];
-  status: number;
-  returnCode: string;
+  status: EnumTransactionStatus;
+  returnCode: EnumReasonCode;
   links: Link[];
 }
 

@@ -1,4 +1,5 @@
-import { CreditCardModel } from '../credit-card.model';
+import { EnumReasonCode, EnumTransactionStatus } from '../../enums';
+import { CreditCardModel, TokenizedCreditCardModel } from '../credit-card.model';
 import { Link } from '../link-model';
 
 export interface Customer {
@@ -22,7 +23,7 @@ export interface Payment {
   capture: boolean;
   authenticate: boolean;
   recurrent: boolean;
-  creditCard: CreditCardModel;
+  creditCard: CreditCardModel & TokenizedCreditCardModel;
   proofOfSale: string;
   tid: string;
   authorizationCode: string;
@@ -33,8 +34,8 @@ export interface Payment {
   currency: string;
   country: string;
   extraDataCollection: any[];
-  status: number;
-  returnCode: string;
+  status: EnumTransactionStatus;
+  returnCode: EnumReasonCode;
   returnMessage: string;
   link: Link;
   authorizeNow: boolean;
