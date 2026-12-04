@@ -2,6 +2,10 @@
 
 Cliente para a API 3.0 da Cielo e Braspag em Typescript/Nodejs
 
+> **Arquivado.** Este repositório não é mais mantido. A integração com a Cielo (cartão de crédito, débito com 3DS,
+> boleto, Zero Auth e consulta de BIN) agora vive no pacote `@trial-trl/payments-gateway-cielo`, no repositório
+> [trial-trl/payments](https://github.com/trial-trl/payments). O módulo da Braspag não foi levado para lá
+
 [![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://lbesson.mit-license.org/)
 [![Build Status](https://travis-ci.org/trial-trl/cielo.svg?branch=master)](https://travis-ci.org/trial-trl/cielo)
 [![Known Vulnerabilities](https://snyk.io/test/github/trial-trl/cielo/badge.svg?style=flat-square)](https://snyk.io/test/github/trial-trl/cielo)
